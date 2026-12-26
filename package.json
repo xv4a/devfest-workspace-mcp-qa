@@ -1,0 +1,13 @@
+{
+  "name": "bali-tech-pass",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DevFest Bali 2026 starter kit — Ticket & Promo Pricing Engine for Google Workspace MCP + Antigravity 2.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  }
+}
