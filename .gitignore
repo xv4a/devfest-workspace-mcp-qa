@@ -1,0 +1,14 @@
+# Local secrets & OAuth credentials (never commit)
+.env
+.env.*
+!.env.example
+internal-partner-rates.json
+client_secret*.json
+mcp_oauth_tokens.json
+mcp_config.json
+
+# Runtime artifacts
+node_modules/
+dist/
+coverage/
+.DS_Store
