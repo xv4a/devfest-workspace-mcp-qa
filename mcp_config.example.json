@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "gws-docs": {
+      "serverUrl": "https://docsmcp.googleapis.com/mcp/v1",
+      "oauth": {
+        "clientId": "<YOUR_OAUTH_CLIENT_ID>",
+        "clientSecret": "<YOUR_OAUTH_CLIENT_SECRET>"
+      },
+      "enabledTools": ["read_doc"]
+    },
+    "gws-sheets": {
+      "serverUrl": "https://sheetsmcp.googleapis.com/mcp/v1",
+      "oauth": {
+        "clientId": "<YOUR_OAUTH_CLIENT_ID>",
+        "clientSecret": "<YOUR_OAUTH_CLIENT_SECRET>"
+      }
+    }
+  }
+}

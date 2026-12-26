@@ -1,0 +1,5 @@
+Case ID,Scenario,Promo Code,Email,Quantity,Base Price,Expected Final Price,Expected Status,Actual Result,Dev Test Result,Evidence,QA Sign-off
+TC-01,Student with a campus email gets 25% off,STUDENT_BALI,made@unud.ac.id,1,200000,150000,VALID,,PENDING,,
+TC-02,Buyer with a regular email pays full price,STUDENT_BALI,alex@gmail.com,1,200000,200000,REJECTED_EMAIL,,PENDING,,
+TC-03,Campus email in capital letters still works,STUDENT_BALI,KADEK@UNUD.AC.ID,2,200000,300000,VALID,,PENDING,,
+TC-04,Lookalike campus email is rejected,STUDENT_BALI,sari@unud.ac.id.example.com,1,200000,200000,REJECTED_EMAIL,,PENDING,,
